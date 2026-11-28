@@ -111,12 +111,10 @@ Exploratory Data Analysis (EDA)
 RStudio was used to perform:
 
 - Dataset structure and summary analysis.
+- Missing value and duplicate checks.
 - Region-wise sales and profit analysis.
 - Product-wise revenue and profit analysis.
 - Sales channel analysis.
-- Order priority analysis.
-- Missing value and duplicate checks.
-- Outlier detection using the IQR method.
 - Correlation analysis among numerical variables.
 
 # Data Visualization
