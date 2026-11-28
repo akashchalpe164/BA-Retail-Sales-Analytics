@@ -176,10 +176,9 @@ Key Components:
 - Sales Channel Analysis
 
 # Dashboard Screenshot:
-[Insert Page 1 Dashboard Screenshot Here]
+<img width="1165" height="653" alt="image" src="https://github.com/user-attachments/assets/7a79d349-f595-4215-86cd-2b23257aaf3c" />
 
 Page 2 – Regional & Product Analysis
-
 This page focuses on regional and product-level performance.
 
 # Key Components:
@@ -193,7 +192,6 @@ This page focuses on regional and product-level performance.
 https://github.com/akashchalpe164/BA-Retail-Sales-Analytics/blob/main/Regional%20&%20Product%20Analysis.png?raw=true
 
 Interactive Filters
-
 - Year
 - Month
 - Region
