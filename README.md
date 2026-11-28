@@ -1,4 +1,4 @@
-<img width="1171" height="648" alt="Regional   Product Analysis" src="https://github.com/user-attachments/assets/7130b3db-8d7c-4978-b238-2ce7f0c88fc9" /># Retail Sales Analytics
+# Retail Sales Analytics
 Retail & amp; Analytics using SQL, R and Power BI
 
 # Project Overview
@@ -26,5 +26,5 @@ Interactive dashboard for sales, profit, products, regions and sales channels.
 - Build a predictive profit model.
 - Create an interactive business dashboard.
 # Dashboard Images
-
+<img width="1171" height="648" alt="Regional   Product Analysis" src="https://github.com/user-attachments/assets/7130b3db-8d7c-4978-b238-2ce7f0c88fc9" />
 
