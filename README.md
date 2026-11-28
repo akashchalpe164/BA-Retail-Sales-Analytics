@@ -190,7 +190,7 @@ This page focuses on regional and product-level performance.
 - Order Priority Analysis
 
 # Dashboard Screenshot:
-[Insert Page 2 Dashboard Screenshot Here]
+https://github.com/akashchalpe164/BA-Retail-Sales-Analytics/blob/main/Regional%20&%20Product%20Analysis.png?raw=true
 
 Interactive Filters
 
@@ -198,7 +198,6 @@ Interactive Filters
 - Month
 - Region
 - Sales Channel
-Add screenshots showing the dashboard with selected filter values.
 
 # Business Insights & Strategic Recommendations
 The following are the business decisions this analysis is designed to support. Final recommendations should be confirmed using actual dashboard and model results.
