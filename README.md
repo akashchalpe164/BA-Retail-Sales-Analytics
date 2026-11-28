@@ -222,7 +222,7 @@ This Retail & Sales Analytics project demonstrates how SQL, R Programming and Po
 
 The project transforms raw sales information into analytical outputs and interactive dashboards that can support data-driven decision-making.
 
-10. Author & Project Information
+# Author & Project Information
 
 Project: Retail & Sales Analytics
 Domain: Retail & Sales Analytics
