@@ -1,7 +1,4 @@
 
-
-
-DROP TABLE Sales;
 CREATE TABLE Sales (
     Order_ID BIGINT NOT NULL,
     Item_Type VARCHAR(50),
