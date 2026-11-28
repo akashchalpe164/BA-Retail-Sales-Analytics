@@ -189,7 +189,7 @@ This page focuses on regional and product-level performance.
 - Order Priority Analysis
 
 # Dashboard Screenshot:
-https://github.com/akashchalpe164/BA-Retail-Sales-Analytics/blob/main/Regional%20&%20Product%20Analysis.png?raw=true
+<img width="1171" height="648" alt="image" src="https://github.com/user-attachments/assets/c17b5adf-e92c-42ff-9775-f18532eaf160" />
 
 Interactive Filters
 - Year
