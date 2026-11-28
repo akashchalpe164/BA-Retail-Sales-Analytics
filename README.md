@@ -1,5 +1,5 @@
 # Retail Sales Analytics
-Retail & amp; Analytics using SQL, R and Power BI
+Retail & Sales Analytics using SQL, R and Power BI
 
 # Project Overview
 This project focuses on Retail and Sales Analytics using SQL, R Programming and Power BI.
