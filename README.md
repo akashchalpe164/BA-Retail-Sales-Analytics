@@ -224,4 +224,5 @@ The project transforms raw sales information into analytical outputs and interac
 Project: Retail & Sales Analytics
 Domain: Retail & Sales Analytics
 Technologies: PostgreSQL, R Programming and Power BI
-Project Guide: Vishwadeep M.
+
+# Project Guide: Vishwadeep Mankar.
